@@ -11,6 +11,9 @@ Ayush Agarwal
 Computer Vision + Hackathon Builder
 Learning 2D Game Development
 
+$ portfolio
+https://ayuuu-portfol-io.vercel.app/
+
 $ ls projects/
 MuzzleID/      # biometric cattle ID — YOLOv8 + ArcFace + FAISS
 HERO/          # offline AI assistant
